@@ -1,7 +1,5 @@
 import "../assets/scss/legal-page.scss";
-import BodyText from "../components/BodyText";
 import SectionHeading from "../components/SectionHeading";
-import SectionName from "../components/SectionName";
 import type { Language } from "../App";
 import LegalSectionBody from "../components/LegalSectionBody";
 
